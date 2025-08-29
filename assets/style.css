@@ -1,0 +1,13 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+}
+
+.extracto p {
+    text-align: center;
+    font-size: 16px;
+    color: #333;
+    line-height: 1.5;
+    max-width: 600px;
+    margin: 20px auto;
+}
